@@ -4,12 +4,14 @@ An independent audit of the predictions released with Krsteski et al., [*Valid S
 
 **[Read the technical brief (PDF, 4 pages)](output/pdf/Technical_Brief.pdf)**
 
+**Note on AI Aids**
+Analysis code for the two follow-up studies were written with AI assistants. The process record (plans, task specifications, logs) is kept in each study folder. AI assistants are also used to help with some logistics like applying the MIT license. Experiment setup and results confirmation are all completed by me independently.
+
 ## Findings
 
 1. **NHANES rankings come mainly from the prediction distributions.** On daily energy intake, persona prompting lowered MAE for Llama and Mistral and raised it for GPT-4o-mini and Qwen. All four rankings persist after uniformly reassigning each prompt's predictions across respondents (exact expectation). Restoring the true respondent links shifts persona − demo MAE by only 26–95 kcal. Every model does worse than a held-out Day 1 quartile median (about 570 kcal). [Figure](output/pdf/NHANES_Reassignment.pdf) · [Table](output/Supporting_Table.csv)
 2. **ATP1 persona gains depend partly on respondent matching.** Observed gains of 0.05–0.26 points shrink for every model after reassignment within age × income groups. For Qwen the gain disappears. A held-out age × income median beats both prompts for all four models.
 3. **The released ATP2 personas are misaligned, but fixing them does not change the result.** ATP2 personas are copied from ATP1 by row position, not respondent ID. Only 30 of 642 are attached to the right respondent, and in 328 cases the donor's gender differs. In a re-run of Qwen2.5-7B and Llama-3.1-8B with matched personas (3 arms × 5 samples), matched persona − demo MAE is −0.002 [−0.028, 0.023] and −0.008 [−0.040, 0.024]. Matched personas carry respondent-specific signal, but a wider prediction distribution cancels it under MAE. Every arm (0.58–0.66) loses to a party-median baseline (0.39). [atp2_rerun/](atp2_rerun/README.md)
-4. **The paper's NHANES Table 5 cannot be reproduced and contradicts its Table 8.** The released caches reproduce all 14 Table 8 bias cells. Table 8's biases imply macro MAE ≥ 1,547 kcal for demo-only, against 1,257.2 printed in Table 5, and no convention among 758,016 tested fits Table 5. A separate nutrient-lookup defect mis-maps 8.9% of predicted energy. Correcting it halves the macro persona advantage (−109 → −52 kcal) and leaves per-model signs unchanged. [nhanes_reconciliation/](nhanes_reconciliation/README.md)
 
 **Scope.** The usable comparisons cover two ATP items and one dietary target, mostly with one cached output per condition. The audit establishes these properties of the released predictions. It does not settle whether correctly matched personal history adds predictive value beyond the full structured profile.
 
@@ -49,7 +51,6 @@ The upstream `reproduce.py` evaluates the paper's main population-estimation tab
 
 ## Open questions
 
-- **Mistral-7B-Instruct-v0.3 ATP2 re-run.** The requests are built, but the provider served the model incorrectly. An HF Inference Endpoint (bf16) is the planned fallback.
 - **Rectification.** Does the ATP2 persona bug or the large NHANES bias change the paper's PPI/DSL rectified estimates and effective-sample-size gains?
 - **Incremental value of history.** Does a persona prediction add held-out value over a baseline that uses the full structured profile? Answering this needs the original ATP1 persona input histories, so that raw history can be compared with its summary.
 
@@ -57,4 +58,4 @@ The upstream `reproduce.py` evaluates the paper's main population-estimation tab
 
 - **License.** The code and documentation in this repository are released under the [MIT License](LICENSE).
 - **Data and licences.** Upstream data and caches come from [skrsteski/survey-simulations](https://github.com/skrsteski/survey-simulations) (MIT licence) and are not redistributed here. USDA FNDDS and CDC NHANES files are public and are fetched by script. `atp2_rerun/raw/` contains model outputs generated for this audit.
-- **Tools.** Analysis code and reports for the two follow-up studies were written with AI coding assistants (Claude and Codex), with independent re-computation of the headline numbers at each step. The process record (plans, task specifications, logs) is kept in each study folder.
+
