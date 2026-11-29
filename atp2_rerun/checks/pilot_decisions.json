@@ -1,0 +1,22 @@
+{
+  "go": false,
+  "configs": [
+    "qwen",
+    "llama",
+    "mistral_greedy",
+    "mistral_t07"
+  ],
+  "reasons": [
+    "mistralai/Mistral-7B-Instruct-v0.3. No completion probe variant matched the HF pipeline prompt count."
+  ],
+  "bos_adjust": {
+    "qwen": "none",
+    "llama": "none"
+  },
+  "transport": "completions",
+  "measured_cost_per_request": {
+    "qwen": 8.768533333333333e-05,
+    "llama": 0.00010517333333333332
+  },
+  "local_mock": false
+}

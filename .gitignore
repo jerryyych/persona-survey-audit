@@ -1,0 +1,20 @@
+# Upstream inputs: clone separately (see README.md)
+/survey-simulations/
+
+# Environments, caches and credentials
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+.env
+
+# ATP2 re-run: regenerable or third-party (see atp2_rerun/README.md)
+/atp2_rerun/parsed/
+/atp2_rerun/.hf_cache/
+/atp2_rerun/.build_tmp-*/
+/atp2_rerun/requests/*.jsonl
+!/atp2_rerun/requests/messages_*.jsonl
+
+# NHANES reconciliation: third-party downloads and a 141 MB regenerable file
+/nhanes_reconciliation/external/
+/nhanes_reconciliation/checks/01_results.json

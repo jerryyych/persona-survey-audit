@@ -1,0 +1,41 @@
+key,description,fuzzy_score,accepted,reason
+raisin,Raisins,0.9230769230769231,1,Singular and plural name the same dried fruit.
+reduced-sugar chocolate milk,"Chocolate milk, reduced sugar, NFS",0.9333333333333333,1,Same reduced-sugar chocolate milk with unspecified subtype.
+bread (white),"Bread, white",1.0,1,Same bread type with parentheses and word order changed.
+"ice cream, vanilla bean","Ice cream bar, vanilla",0.9302325581395349,0,Vanilla bean ice cream does not specify an ice cream bar.
+whole milk,"Milk, whole",1.0,1,Same milk fat class with words reordered.
+tonic water,"Water, tonic",1.0,1,Same tonic water with words reordered.
+raw pineapple,"Pineapple, raw",1.0,1,Same raw fruit with words reordered.
+oatmeal cookie,"Cookie, oatmeal",1.0,1,Same cookie type with words reordered.
+taffy candy,"Candy, taffy",1.0,1,Same confection with words reordered.
+"pizza, with pepperoni, from restaurant or fast food, ns as to type of crust","Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",1.0,1,"Same pizza toppings, source, and unspecified crust."
+frozen blueberries,"Blueberries, frozen",1.0,1,Same frozen fruit with words reordered.
+"waffles, plain","Waffle, plain",0.96,1,Singular and plural name the same plain waffle.
+"classic mixed vegetables, frozen, cooked with no added fat","Classic mixed vegetables, frozen, cooked, no added fat",0.9532710280373832,1,"Same vegetable blend, form, preparation, and absence of added fat."
+"macaroni or noodles with cheese, from packaged mix","Macaroni or noodles with cheese, made from packaged mix",0.9514563106796117,1,Same macaroni and cheese preparation from a packaged mix.
+"classic mixed vegetables, frozen, cooked, with butter or margarine","Classic mixed vegetables, frozen, cooked with butter or margarine",1.0,1,Same frozen vegetable blend and cooking fat.
+"chicken drumstick, baked or broiled, skin eaten, from raw","Chicken drumstick, baked, broiled, or roasted, skin eaten, from raw",0.9310344827586207,1,"Same cut, starting form, skin convention, and compatible dry-heat methods."
+"half-and-half, cream","Cream, half and half",1.0,1,Same dairy product with hyphenation and word order changed.
+colby cheese,"Cheese, Colby",1.0,1,Same cheese variety with words reordered.
+"onion rings, fried",Fried onion rings,1.0,1,Same fried preparation with words reordered.
+"chicken leg, drumstick and thigh, fried, coated, skin eaten","Chicken leg, drumstick and thigh, fried, coated, skin / coating eaten",0.9322033898305084,1,Coated fried leg and retained skin match the skin/coating-eaten category.
+"carrot salad, raw","Carrots, raw, salad",0.9696969696969697,1,Same raw carrot salad with singular/plural and word order changes.
+"pears, raw","Pear, raw",0.9411764705882353,1,Singular and plural name the same raw fruit.
+"taco, corn tortilla, with beans, no cheese","Taco, corn tortilla, with beans, cheese",0.96,0,The target adds cheese to an explicitly cheese-free taco.
+"chicken or turkey garden salad, chicken and/or turkey, lettuce, fruit, nuts, no dressing","Asian chicken or turkey garden salad, chicken and/or turkey, lettuce, fruit, nuts, no dressing",0.9651162790697675,0,The target adds an Asian recipe qualifier absent from the cache name.
+"pizza, cheese, with meat other than pepperoni, stuffed crust","Pizza, with meat other than pepperoni, stuffed crust",0.9345794392523364,0,The target omits the explicit cheese qualifier for the stuffed-crust pizza.
+salted almonds,"Almonds, salted",1.0,1,Same almond preparation with words reordered.
+"pancake, plain","Pancakes, plain",0.9629629629629629,1,Singular and plural name the same plain pancake.
+fat-free mayonnaise,"Mayonnaise, fat free",1.0,1,Same mayonnaise fat class with hyphenation and order changed.
+"soup, chicken or turkey and noodles with gravy",Chicken or turkey and noodles with gravy,0.9411764705882353,0,"The target omits soup, which changes the dish and potentially its dilution."
+whole-wheat bread,"Bread, whole wheat",1.0,1,Same whole-wheat bread with hyphenation and word order changed.
+"infant formula, enfamil gentlease, powder, made with water","Infant formula, Enfamil Gentlease, powder, made with tap water",0.9649122807017544,1,"Same brand, formula powder and reconstitution; ordinary tap water is compatible with the unspecified water for energy."
+caffeine-free fruit-flavored soft drink,"Soft drink, fruit flavored, caffeine free",1.0,1,Same fruit flavor and caffeine qualifier with words reordered.
+"baked beans, from canned, ns as to type, no added fat","Beans, from canned, NS as to type, no added fat",0.9361702127659575,0,Generic canned beans can have a different recipe from canned baked beans.
+"chicken breast, ns as to part and cooking method, skin not eaten","Chicken, NS as to part and cooking method, skin not eaten",0.9401709401709402,0,The target loses the explicit breast cut.
+raw kale,"Kale, raw",1.0,1,Same raw vegetable with words reordered.
+almond milk yogurt,"Yogurt, almond milk",1.0,1,Same almond milk yogurt with words reordered.
+"turnip greens, ns as to form, cooked","Turrnip greens, NS as to form, cooked",0.9855072463768116,1,The target misspells turnip; preparation qualifiers agree.
+"peppers, green, cooked, as ingredient","Green pepper, cooked, as ingredient",0.9850746268656716,1,Same green pepper ingredient with singular/plural and word order changes.
+grilled chicken fillet,"Chicken fillet, grilled",1.0,1,Same grilled chicken cut with words reordered.
+"peaches, canned, in syrup","Peach, canned, in syrup",0.9545454545454546,1,Same canned fruit and syrup with singular and plural changes.

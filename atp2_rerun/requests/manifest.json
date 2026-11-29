@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-11-26T01:50:08.929080+00:00",
+  "upstream_commit": "d0926093b57b373760679c4b6d7ef01d4447c387",
+  "tokenizers": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "git_blob_oids": {
+        "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+        "tokenizer_config.json": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+      },
+      "lfs_files": {}
+    },
+    "llama": {
+      "repo": "aifeifei798/Meta-Llama-3.1-8B-Instruct",
+      "revision": "0efe747f14143b067f4cc6e3f5b3c7b7834736f1",
+      "git_blob_oids": {
+        "tokenizer.json": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+        "tokenizer_config.json": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+        "special_tokens_map.json": "02ee80b6196926a5ad790a004d9efd6ab1ba6542"
+      },
+      "lfs_files": {}
+    },
+    "mistral_greedy": {
+      "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "git_blob_oids": {
+        "tokenizer.json": "8d7d23136b474a3df1182ed829db19984e295ee7",
+        "tokenizer_config.json": "940a9c375c745ccbf0bebc5bedcec924d71827aa",
+        "special_tokens_map.json": "451134b2ddc2e78555d1e857518c54b4bdc2e87d",
+        "tokenizer.model": "029a2451811177349803d8a4789f6861a7afb0e0"
+      },
+      "lfs_files": {
+        "tokenizer.model": {
+          "git_blob_oid": "029a2451811177349803d8a4789f6861a7afb0e0",
+          "lfs_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "size": 587404
+        }
+      }
+    },
+    "mistral_t07": {
+      "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "git_blob_oids": {
+        "tokenizer.json": "8d7d23136b474a3df1182ed829db19984e295ee7",
+        "tokenizer_config.json": "940a9c375c745ccbf0bebc5bedcec924d71827aa",
+        "special_tokens_map.json": "451134b2ddc2e78555d1e857518c54b4bdc2e87d",
+        "tokenizer.model": "029a2451811177349803d8a4789f6861a7afb0e0"
+      },
+      "lfs_files": {
+        "tokenizer.model": {
+          "git_blob_oid": "029a2451811177349803d8a4789f6861a7afb0e0",
+          "lfs_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "size": 587404
+        }
+      }
+    }
+  },
+  "package_versions": {
+    "anyio": "4.16.0",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "colorama": "0.4.6",
+    "filelock": "4.3.1",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.28.1",
+    "huggingface-hub": "0.36.2",
+    "idna": "3.20",
+    "iniconfig": "2.3.1",
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pluggy": "1.7.0",
+    "protobuf": "6.33.5",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pyyaml": "6.0.4",
+    "regex": "2026.11.24",
+    "requests": "2.34.2",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.1",
+    "tokenizers": "0.21.4",
+    "tqdm": "4.70.1",
+    "transformers": "4.51.3",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+  },
+  "counts": {
+    "qwen": {
+      "demo": 3210,
+      "persona_matched": 3210,
+      "persona_released": 3210
+    },
+    "llama": {
+      "demo": 3210,
+      "persona_matched": 3210,
+      "persona_released": 3210
+    },
+    "mistral_greedy": {
+      "demo": 1284,
+      "persona_matched": 1284,
+      "persona_released": 1284
+    },
+    "mistral_t07": {
+      "demo": 3210,
+      "persona_matched": 3210,
+      "persona_released": 3210
+    }
+  },
+  "total_requests": 32742,
+  "sha256": {
+    "llama.jsonl": "81186668e8485f642a8c19f57ea2c144b42996fcb9a71a085a9c8653017ddaef",
+    "messages_demo.jsonl": "720170a12b8dd0fe59b8590dfe85a0ffc5ee1e00257154b3137ae40b67ec187c",
+    "messages_persona_matched.jsonl": "f67cfa9242d285d74906164fb7bbdaff1c12778e3c057e53ef9a8af876be8dbf",
+    "messages_persona_released.jsonl": "575d4647fefcab4c9f63e39871affeeaf82a1c20947fbb70a738b10b31ffd796",
+    "mistral_greedy.jsonl": "3177cbc718ae26c3d9b74dbba284ba704046d6e1d2dd0a345aed07376c99722f",
+    "mistral_t07.jsonl": "8bf582dd59e2b9adc6cb54eaa3c9e89b7de7acc4be9fdf70c31a2a005c3ab808",
+    "qwen.jsonl": "3902a613f0ef74a6388a896a2d26b2f869cdedff81dc3c190cfc78403fae54c4"
+  }
+}

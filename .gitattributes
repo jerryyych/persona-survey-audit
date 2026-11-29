@@ -1,0 +1,3 @@
+# Store every file byte for byte. Outputs are checked against regenerated files
+# and SHA-256 manifests, so line-ending conversion would break reproduction.
+* -text

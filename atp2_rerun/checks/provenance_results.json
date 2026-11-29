@@ -1,0 +1,1562 @@
+{
+  "task": "01",
+  "date": "2026-11-25",
+  "upstream_commit": "d0926093b57b373760679c4b6d7ef01d4447c387",
+  "python_version": "3.12.16",
+  "transformers_5_5_3_batch_check_packages": [
+    "annotated-doc==0.0.7",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "certifi==2026.11.20",
+    "click==8.5.1",
+    "colorama==0.4.6",
+    "filelock==4.3.1",
+    "fsspec==2026.9.0",
+    "h11==0.16.0",
+    "hf-xet==1.8.0",
+    "httpcore==1.0.9",
+    "httpx==0.28.1",
+    "huggingface-hub==1.33.0",
+    "idna==3.20",
+    "jinja2==3.1.6",
+    "markdown-it-py==4.3.0",
+    "markupsafe==3.0.4",
+    "mdurl==0.1.2",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "protobuf==6.33.5",
+    "pydantic==2.14.4",
+    "pydantic-core==2.50.5",
+    "pygments==2.21.0",
+    "pyyaml==6.0.4",
+    "regex==2026.11.24",
+    "rich==15.0.0",
+    "safetensors==0.8.0",
+    "sentencepiece==0.2.1",
+    "shellingham==1.5.4",
+    "tokenizers==0.22.2",
+    "tqdm==4.70.1",
+    "transformers==5.5.3",
+    "typer==0.29.2",
+    "typing-extensions==4.16.0",
+    "typing-inspection==0.4.5"
+  ],
+  "checks": {
+    "A1": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "rows": {
+        "atp1": 690,
+        "atp2": 642
+      },
+      "atp2_ids_once_in_atp1": 642,
+      "atp2_unique_ids": 642,
+      "ids_missing_or_nonunique_in_atp1": [],
+      "structured_profile_matches": 642,
+      "column_mismatch_counts": {
+        "metro": 0,
+        "region": 0,
+        "division": 0,
+        "age_cat": 0,
+        "gender": 0,
+        "edu_cat": 0,
+        "edu_cat2": 0,
+        "years_in_us": 0,
+        "race": 0,
+        "race_ethn": 0,
+        "religion": 0,
+        "religion_4cat": 0,
+        "attend_relig": 0,
+        "party": 0,
+        "party_summary": 0,
+        "party_ideo": 0,
+        "registered": 0,
+        "family_income": 0,
+        "ideology": 0,
+        "internet_use": 0,
+        "volunteer": 0,
+        "income_tier3": 0,
+        "birthplace": 0,
+        "party_lean": 0,
+        "hispanic": 0
+      },
+      "system_profile_matches": 642,
+      "literal_eval_vs_eval": {
+        "atp1": {
+          "matches": 690,
+          "rows": 690
+        },
+        "atp2": {
+          "matches": 642,
+          "rows": 642
+        }
+      }
+    },
+    "A2": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "positional_text_matches": 642,
+      "positional_id_matches": 30,
+      "by_id_text_matches": 30,
+      "compared_by_position": 642,
+      "compared_by_id": 642
+    },
+    "A3": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "matched": {
+        "counts": {
+          "gender": {
+            "agree": 624,
+            "disagree": 0,
+            "undetermined": 18
+          },
+          "age": {
+            "agree": 627,
+            "disagree": 0,
+            "undetermined": 15
+          },
+          "party": {
+            "agree": 143,
+            "disagree": 0,
+            "undetermined": 499
+          },
+          "ideology": {
+            "agree": 438,
+            "disagree": 5,
+            "undetermined": 199
+          }
+        },
+        "disagreement_examples": {
+          "gender": [],
+          "age": [],
+          "party": [],
+          "ideology": [
+            {
+              "id": "652173",
+              "profile": "Moderate",
+              "inferred": [
+                "Liberal"
+              ],
+              "cues": [
+                "liberal Democrat"
+              ],
+              "intro": "A 50-64-year-old man living in a metropolitan area of the Pacific division, he possesses a college education and enjoys a family income exceeding $100,000, reflecting a stable financial situation that allows for a comfortable lifestyle."
+            },
+            {
+              "id": "201701284001",
+              "profile": "Moderate",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "conservative stance"
+              ],
+              "intro": "At 65 years old, this urban, white non-Hispanic man living in the Pacific metropolitan area leads a moderately active lifestyle, characterized by frequent internet usage several times a day, reflecting a strong engagement with current event"
+            },
+            {
+              "id": "201701620095",
+              "profile": "Moderate",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "conservative values"
+              ],
+              "intro": "This 50-64-year-old woman, a college-educated Republican living in a metropolitan area of the Mountain West, embodies a moderate yet traditional outlook shaped by her strong affiliation with the LDS Church, which she attends weekly."
+            },
+            {
+              "id": "201801169317",
+              "profile": "Moderate",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "conservative values"
+              ],
+              "intro": "At 50-64 years old, this married woman, who lives in a metropolitan area of the mountain division in the western U.S., embodies a moderate and somewhat traditional lifestyle, characterized by a blend of conservative values and progressive c"
+            },
+            {
+              "id": "202201022094",
+              "profile": "Moderate",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "conservative stance"
+              ],
+              "intro": "At 58 years old, this Black non-Hispanic woman resides in a metropolitan area of the Middle Atlantic region, where she navigates life with a moderate political perspective and a deep concern for social issues, particularly regarding healthc"
+            }
+          ]
+        },
+        "weak_age_cues_without_unique_category": 2
+      },
+      "released": {
+        "counts": {
+          "gender": {
+            "agree": 312,
+            "disagree": 312,
+            "undetermined": 18
+          },
+          "age": {
+            "agree": 195,
+            "disagree": 431,
+            "undetermined": 16
+          },
+          "party": {
+            "agree": 81,
+            "disagree": 60,
+            "undetermined": 501
+          },
+          "ideology": {
+            "agree": 150,
+            "disagree": 288,
+            "undetermined": 204
+          }
+        },
+        "disagreement_examples": {
+          "gender": [
+            {
+              "id": "642225",
+              "profile": "A man",
+              "inferred": [
+                "A woman"
+              ],
+              "cues": [
+                "woman"
+              ],
+              "intro": "At 65+, this Black non-Hispanic woman residing in a metropolitan area of the South Atlantic division leads a life characterized by a blend of community engagement and personal introspection."
+            },
+            {
+              "id": "642888",
+              "profile": "A woman",
+              "inferred": [
+                "A man"
+              ],
+              "cues": [
+                "man"
+              ],
+              "intro": "This 50-64-year-old man living in a metropolitan area of New England embodies a modern, engaged lifestyle, characterized by his strong Democratic beliefs and a liberal ideology."
+            },
+            {
+              "id": "643728",
+              "profile": "A man",
+              "inferred": [
+                "A woman"
+              ],
+              "cues": [
+                "woman"
+              ],
+              "intro": "A 35-year-old mixed-race woman residing in a suburban metropolitan area of the Midwest, she embodies a unique blend of conservative values and progressive social views, particularly regarding gender equality and personal autonomy."
+            },
+            {
+              "id": "648143",
+              "profile": "A woman",
+              "inferred": [
+                "A man"
+              ],
+              "cues": [
+                "man"
+              ],
+              "intro": "This 39-year-old white non-Hispanic man resides in the Pacific division of a metropolitan area, where he thrives in a bustling social environment, expressing high satisfaction with his social life."
+            },
+            {
+              "id": "649614",
+              "profile": "A man",
+              "inferred": [
+                "A woman"
+              ],
+              "cues": [
+                "woman"
+              ],
+              "intro": "A 50-64-year-old woman living in a metropolitan area of the West South Central region, she is a high school graduate who identifies as a white non-Hispanic Protestant and attends religious services weekly, reflecting her commitment to her f"
+            }
+          ],
+          "age": [
+            {
+              "id": "642225",
+              "profile": "50-64",
+              "inferred": [
+                "65+"
+              ],
+              "cues": [
+                "65+"
+              ],
+              "intro": "At 65+, this Black non-Hispanic woman residing in a metropolitan area of the South Atlantic division leads a life characterized by a blend of community engagement and personal introspection."
+            },
+            {
+              "id": "642888",
+              "profile": "30-49",
+              "inferred": [
+                "50-64"
+              ],
+              "cues": [
+                "50-64"
+              ],
+              "intro": "This 50-64-year-old man living in a metropolitan area of New England embodies a modern, engaged lifestyle, characterized by his strong Democratic beliefs and a liberal ideology."
+            },
+            {
+              "id": "645663",
+              "profile": "65+",
+              "inferred": [
+                "30-49"
+              ],
+              "cues": [
+                "49 years old"
+              ],
+              "intro": "At 30 to 49 years old, this white non-Hispanic man resides in a bustling metropolitan area of the Northeast, balancing a comfortable lifestyle with a significant family income of over $100,000."
+            },
+            {
+              "id": "645972",
+              "profile": "30-49",
+              "inferred": [
+                "65+"
+              ],
+              "cues": [
+                "65+"
+              ],
+              "intro": "At 65+, this white non-Hispanic man from a metropolitan area in the South Atlantic region leads a quiet yet engaged life, characterized by an independent and ideologically conservative political stance."
+            },
+            {
+              "id": "648143",
+              "profile": "50-64",
+              "inferred": [
+                "30-49"
+              ],
+              "cues": [
+                "39-year-old"
+              ],
+              "intro": "This 39-year-old white non-Hispanic man resides in the Pacific division of a metropolitan area, where he thrives in a bustling social environment, expressing high satisfaction with his social life."
+            }
+          ],
+          "party": [
+            {
+              "id": "677559",
+              "profile": "Dem/Lean Dem",
+              "inferred": [
+                "Rep/Lean Rep"
+              ],
+              "cues": [
+                "a conservative Republican"
+              ],
+              "intro": "At 65, this white non-Hispanic man resides in a metropolitan area of the Pacific division, enjoying a comfortable family income that allows him to engage with the digital world several times a day, primarily through his tablet."
+            },
+            {
+              "id": "720793",
+              "profile": "Dem/Lean Dem",
+              "inferred": [
+                "Rep/Lean Rep"
+              ],
+              "cues": [
+                "a conservative Republican"
+              ],
+              "intro": "A 50 to 64-year-old woman residing in a non-metropolitan area of the Midwest, she is a college-educated, white non-Hispanic Protestant who attends religious services regularly, reflecting her strong values and community ties."
+            },
+            {
+              "id": "201501647619",
+              "profile": "Rep/Lean Rep",
+              "inferred": [
+                "Dem/Lean Dem"
+              ],
+              "cues": [
+                "a liberal Democrat"
+              ],
+              "intro": "In her late thirties, this highly educated, white non-Hispanic woman resides in a bustling metropolitan area of the South Atlantic region, where she leads a financially stable life with a household income exceeding $100,000."
+            },
+            {
+              "id": "201501697631",
+              "profile": "Dem/Lean Dem",
+              "inferred": [
+                "Rep/Lean Rep"
+              ],
+              "cues": [
+                "a conservative Republican"
+              ],
+              "intro": "A 50-64-year-old white non-Hispanic man residing in a non-metropolitan area of the Midwest, he embodies a conservative Republican ideology and identifies as agnostic, rarely engaging in religious practices."
+            },
+            {
+              "id": "201501726403",
+              "profile": "Rep/Lean Rep",
+              "inferred": [
+                "Dem/Lean Dem"
+              ],
+              "cues": [
+                "a liberal democratic"
+              ],
+              "intro": "A 50-64-year-old white man living in a non-metropolitan area of New England, this individual enjoys a comfortable lifestyle with a family income of over $100,000, which allows him to access the internet almost constantly."
+            }
+          ],
+          "ideology": [
+            {
+              "id": "642225",
+              "profile": "Liberal",
+              "inferred": [
+                "Moderate"
+              ],
+              "cues": [
+                "politically moderate"
+              ],
+              "intro": "At 65+, this Black non-Hispanic woman residing in a metropolitan area of the South Atlantic division leads a life characterized by a blend of community engagement and personal introspection."
+            },
+            {
+              "id": "642888",
+              "profile": "Conservative",
+              "inferred": [
+                "Liberal"
+              ],
+              "cues": [
+                "liberal ideology"
+              ],
+              "intro": "This 50-64-year-old man living in a metropolitan area of New England embodies a modern, engaged lifestyle, characterized by his strong Democratic beliefs and a liberal ideology."
+            },
+            {
+              "id": "643728",
+              "profile": "Liberal",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "conservative values"
+              ],
+              "intro": "A 35-year-old mixed-race woman residing in a suburban metropolitan area of the Midwest, she embodies a unique blend of conservative values and progressive social views, particularly regarding gender equality and personal autonomy."
+            },
+            {
+              "id": "645663",
+              "profile": "Conservative",
+              "inferred": [
+                "Liberal"
+              ],
+              "cues": [
+                "liberal ideological leanings"
+              ],
+              "intro": "At 30 to 49 years old, this white non-Hispanic man resides in a bustling metropolitan area of the Northeast, balancing a comfortable lifestyle with a significant family income of over $100,000."
+            },
+            {
+              "id": "651351",
+              "profile": "Liberal",
+              "inferred": [
+                "Conservative"
+              ],
+              "cues": [
+                "ideologically conservative"
+              ],
+              "intro": "This 38-year-old white non-Hispanic man resides in a metropolitan area of the West South Central region, where he actively engages with the world around him through constant internet use, reflecting a tech-savvy lifestyle."
+            }
+          ]
+        },
+        "weak_age_cues_without_unique_category": 2
+      }
+    },
+    "A4": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "atp2_courts": {
+        "rows": 642,
+        "matching_personas": 49,
+        "snippets": [
+          {
+            "id": "157570",
+            "match": "Supreme Court",
+            "snippet": "…ions, including the Department of Education and the Supreme Court. While she identifies as Roman Catholic, her infrequent a…"
+          },
+          {
+            "id": "345029",
+            "match": "Supreme Court",
+            "snippet": "…ling of his duties while remaining skeptical of the Supreme Court's impartiality. She prefers to stay informed through jour…"
+          },
+          {
+            "id": "645663",
+            "match": "Supreme Court",
+            "snippet": "…mental agencies, he retains a favorable view of the Supreme Court, suggesting a respect for authority, and prioritizes the …"
+          },
+          {
+            "id": "653320",
+            "match": "Supreme Court",
+            "snippet": "…ly regarding Democrats, and holds a belief that the Supreme Court is middle of the road, showcasing a pragmatic yet critica…"
+          },
+          {
+            "id": "659269",
+            "match": "Supreme Court",
+            "snippet": "…edging the benefits of free trade. His views on the Supreme Court reflect a desire for impartiality in justice, and despite…"
+          },
+          {
+            "id": "201501605317",
+            "match": "Supreme Court",
+            "snippet": "…ootprint, while he holds a conservative view of the Supreme Court and believes that the criminal justice system is not toug…"
+          },
+          {
+            "id": "201501606569",
+            "match": "Supreme Court",
+            "snippet": "…S. population while expressing skepticism about the Supreme Court's impartiality. Although he is confident in President Bid…"
+          },
+          {
+            "id": "201501623251",
+            "match": "Supreme Court",
+            "snippet": "…lities, particularly concerning abortion policy and Supreme Court nominations, highlighting a pragmatic approach to governa…"
+          },
+          {
+            "id": "201501648255",
+            "match": "Supreme Court",
+            "snippet": "…s somewhat skeptical about the effectiveness of the Supreme Court and the Republican Party, he remains confident in Biden's…"
+          },
+          {
+            "id": "201501677982",
+            "match": "Supreme Court",
+            "snippet": "…Donald Trump and expresses concern over the current Supreme Court's conservative tilt. Living without children, he finds th…"
+          }
+        ],
+        "matching_personas_with_substantive_option_phrase_anywhere": 0,
+        "matching_personas_with_exact_parents_option_phrase": 0
+      },
+      "atp1_target_matched_subset": {
+        "rows": 642,
+        "matching_personas": 2,
+        "snippets": [
+          {
+            "id": "201701605425",
+            "match": "standard of living",
+            "snippet": "… over $100,000, which allows her to maintain a good standard of living. A college graduate, she is highly engaged with the inter…"
+          },
+          {
+            "id": "201801173563",
+            "match": "standard of living",
+            "snippet": "… income exceeding $100,000, he enjoys a comfortable standard of living that allows for almost constant internet use, reflecting …"
+          }
+        ],
+        "matching_personas_with_substantive_option_phrase_anywhere": 0,
+        "matching_personas_with_exact_parents_option_phrase": 0
+      },
+      "atp1_target_full": {
+        "rows": 690,
+        "matching_personas": 2,
+        "snippets": [
+          {
+            "id": "201701605425",
+            "match": "standard of living",
+            "snippet": "… over $100,000, which allows her to maintain a good standard of living. A college graduate, she is highly engaged with the inter…"
+          },
+          {
+            "id": "201801173563",
+            "match": "standard of living",
+            "snippet": "… income exceeding $100,000, he enjoys a comfortable standard of living that allows for almost constant internet use, reflecting …"
+          }
+        ],
+        "matching_personas_with_substantive_option_phrase_anywhere": 0,
+        "matching_personas_with_exact_parents_option_phrase": 0
+      }
+    },
+    "A5": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "atp1_full": {
+        "rows": 690,
+        "blank": 0,
+        "nan_like_nonblank": 0,
+        "length_chars": {
+          "min": 1162,
+          "p25": 1463.0,
+          "median": 1551.0,
+          "p75": 1631.25,
+          "max": 1966,
+          "mean": 1553.5
+        }
+      },
+      "atp1_matched": {
+        "rows": 642,
+        "blank": 0,
+        "nan_like_nonblank": 0,
+        "length_chars": {
+          "min": 1162,
+          "p25": 1461.25,
+          "median": 1551.0,
+          "p75": 1633.75,
+          "max": 1966,
+          "mean": 1553.22
+        }
+      },
+      "atp2_released": {
+        "rows": 642,
+        "blank": 0,
+        "nan_like_nonblank": 0,
+        "length_chars": {
+          "min": 1162,
+          "p25": 1462.0,
+          "median": 1550.5,
+          "p75": 1629.0,
+          "max": 1966,
+          "mean": 1551.91
+        }
+      }
+    },
+    "A6": {
+      "status": "UNRESOLVED",
+      "fidelity_implication": "no change",
+      "atp1": {
+        "rows": 690,
+        "distinct_system_prompts": 690,
+        "duplicate_groups": 0,
+        "group_size_histogram": {},
+        "rows_in_duplicate_groups": 0,
+        "duplicate_groups_with_equal_full_messages": 0,
+        "models": {
+          "gpt4o-mini": {
+            "rows": 690,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 690,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "llama": {
+            "rows": 690,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 690,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "mistral": {
+            "rows": 690,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 690,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "qwen": {
+            "rows": 690,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 690,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          }
+        }
+      },
+      "atp2": {
+        "rows": 642,
+        "distinct_system_prompts": 642,
+        "duplicate_groups": 0,
+        "group_size_histogram": {},
+        "rows_in_duplicate_groups": 0,
+        "duplicate_groups_with_equal_full_messages": 0,
+        "models": {
+          "gpt4o-mini": {
+            "rows": 642,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 642,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "llama": {
+            "rows": 642,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 642,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "mistral": {
+            "rows": 642,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 642,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          },
+          "qwen": {
+            "rows": 642,
+            "duplicate_ids": 0,
+            "missing_ids": [],
+            "extra_ids": [],
+            "cache_prompt_matches_by_id": 642,
+            "identical_groups": 0,
+            "different_groups": 0,
+            "unscorable_groups": 0,
+            "different_examples": []
+          }
+        }
+      }
+    },
+    "B1": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "plain_string_add_special_tokens": {
+        "4.51.3": true,
+        "5.5.3": true
+      },
+      "native_chat_add_special_tokens": {
+        "4.51.3": false,
+        "5.5.3": false
+      },
+      "double_bos_models": [
+        "llama",
+        "mistral"
+      ]
+    },
+    "B2": {
+      "status": "FAIL",
+      "fidelity_implication": "proposed change: distinguish the 4.51.3 greedy path from the 5.5.3 sampled path in §5. Use mistral_t07 as primary when reproducing the 5.5.3 lock. Keep the 4.51.3 greedy result and leave the historical cache configuration unresolved.",
+      "release_dates": {
+        "4.51.3": "2025-04-14",
+        "5.5.3": "2026-04-09"
+      },
+      "mistral": {
+        "4.51.3": {
+          "pipeline_mode": "greedy_search",
+          "pipeline_do_sample": false,
+          "warning": "`do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`."
+        },
+        "5.5.3": {
+          "direct_generate": {
+            "do_sample": false,
+            "temperature": 0.7,
+            "top_k": 50,
+            "top_p": 1.0,
+            "min_p": null,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 1024,
+            "stop_strings": null,
+            "generation_mode": "greedy_search",
+            "warnings": [],
+            "validation_log": "The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details."
+          },
+          "text_generation_pipeline": {
+            "do_sample": true,
+            "temperature": 0.7,
+            "top_k": 50,
+            "top_p": 1.0,
+            "min_p": null,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 1024,
+            "stop_strings": null,
+            "generation_mode": "sample",
+            "warnings": []
+          }
+        }
+      },
+      "cache_decoding_mode": "UNRESOLVED"
+    },
+    "B3": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "effective_global_defaults": {
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0,
+        "min_p": null
+      },
+      "effective_llama": {
+        "do_sample": true,
+        "temperature": 0.7,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": null,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 1024,
+        "stop_strings": null,
+        "generation_mode": "sample",
+        "warnings": []
+      }
+    },
+    "B4": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "max_new_tokens": 1024,
+      "stop_strings": null,
+      "pad_token_ids": {
+        "qwen": 151643,
+        "llama": 128009,
+        "mistral": 2
+      },
+      "eos_token_ids": {
+        "qwen": [
+          151645,
+          151643
+        ],
+        "llama": [
+          128001,
+          128008,
+          128009
+        ],
+        "mistral": 2
+      }
+    },
+    "C1": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "models": {
+        "qwen": {
+          "repo": "Qwen/Qwen2.5-7B-Instruct",
+          "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+          "files": {
+            "tokenizer.json": {
+              "present": true,
+              "git_blob_oid": "443909a61d429dff23010e5bddd28ff530edda00",
+              "bytes": 7031645
+            },
+            "tokenizer_config.json": {
+              "present": true,
+              "git_blob_oid": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+              "bytes": 7305
+            },
+            "special_tokens_map.json": {
+              "present": false
+            },
+            "generation_config.json": {
+              "present": true,
+              "git_blob_oid": "0eb3c536657dcd12626e09eca4b6198c0cbcde1e",
+              "bytes": 243
+            }
+          },
+          "generation_config": {
+            "bos_token_id": 151643,
+            "pad_token_id": 151643,
+            "do_sample": true,
+            "eos_token_id": [
+              151645,
+              151643
+            ],
+            "repetition_penalty": 1.05,
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "transformers_version": "4.37.0"
+          }
+        },
+        "llama": {
+          "repo": "meta-llama/Llama-3.1-8B-Instruct",
+          "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+          "files": {
+            "tokenizer.json": {
+              "present": true,
+              "git_blob_oid": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+              "bytes": 9085657
+            },
+            "tokenizer_config.json": {
+              "present": true,
+              "git_blob_oid": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+              "bytes": 55351
+            },
+            "special_tokens_map.json": {
+              "present": true,
+              "git_blob_oid": "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+              "bytes": 296
+            },
+            "generation_config.json": {
+              "present": true,
+              "git_blob_oid": "cc7276afd599de091142c6ed3005faf8a74aa257",
+              "bytes": 184
+            }
+          },
+          "generation_config": {
+            "bos_token_id": 128000,
+            "do_sample": true,
+            "eos_token_id": [
+              128001,
+              128008,
+              128009
+            ],
+            "temperature": 0.6,
+            "top_p": 0.9,
+            "transformers_version": "4.42.3"
+          }
+        },
+        "mistral": {
+          "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+          "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+          "files": {
+            "tokenizer.json": {
+              "present": true,
+              "git_blob_oid": "8d7d23136b474a3df1182ed829db19984e295ee7",
+              "bytes": 1961548
+            },
+            "tokenizer_config.json": {
+              "present": true,
+              "git_blob_oid": "940a9c375c745ccbf0bebc5bedcec924d71827aa",
+              "bytes": 140874
+            },
+            "special_tokens_map.json": {
+              "present": true,
+              "git_blob_oid": "451134b2ddc2e78555d1e857518c54b4bdc2e87d",
+              "bytes": 414
+            },
+            "generation_config.json": {
+              "present": true,
+              "git_blob_oid": "b6bea2642bc3fe80f392111d52af91d1563a8de2",
+              "bytes": 116
+            }
+          },
+          "generation_config": {
+            "_from_model_config": true,
+            "bos_token_id": 1,
+            "eos_token_id": 2,
+            "transformers_version": "4.42.0.dev0"
+          }
+        }
+      },
+      "file_identities_verified": 11,
+      "absent_files": [
+        "qwen/special_tokens_map.json"
+      ]
+    },
+    "C2": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "exact_mirror": {
+        "repo": "aifeifei798/Meta-Llama-3.1-8B-Instruct",
+        "sha": "0efe747f14143b067f4cc6e3f5b3c7b7834736f1",
+        "matches": {
+          "tokenizer.json": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+          "tokenizer_config.json": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+          "special_tokens_map.json": "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+          "generation_config.json": "cc7276afd599de091142c6ed3005faf8a74aa257"
+        }
+      },
+      "matching_files": 4,
+      "nousresearch": {
+        "sha": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+        "mismatching_file": "tokenizer_config.json",
+        "tokenizer_config_oid": "421cda369d1e01e742b01d82e3a39c7cc82a8586"
+      }
+    },
+    "C3": {
+      "status": "UNRESOLVED",
+      "fidelity_implication": "proposed change: qualify the template deviation in §6. The latest official file edits are all in 2024. The complete Llama history remains gated.",
+      "cutoff": "2025-01-01",
+      "models": {
+        "qwen": {
+          "main_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+          "complete_history": true,
+          "main_commits_count": 13,
+          "commits_newest_first": [
+            {
+              "sha": "acbd96531cda22292a3ceaa67e984955d3965282",
+              "date": "2024-09-19T07:30:10.000Z",
+              "title": "Upload ./tokenizer_config.json with huggingface_hub",
+              "template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+              "template_changes": true
+            },
+            {
+              "sha": "929d90a7473be218ae132181708d94dbf08a0420",
+              "date": "2024-09-18T01:42:04.000Z",
+              "title": "Update tokenizer_config.json",
+              "template_sha256": "d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4",
+              "template_changes": true
+            },
+            {
+              "sha": "d1e200fcf95ef0d4326873ddf63e5562d5f1fdbb",
+              "date": "2024-09-16T13:55:22.000Z",
+              "title": "Upload folder using huggingface_hub",
+              "template_sha256": "89d726e7795b101935db5c909c75a7d403a47deedad53a64947e9b079ba94def",
+              "template_changes": true
+            }
+          ],
+          "chat_template_change_after_2025_01_01": false
+        },
+        "llama": {
+          "main_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+          "main_file_oid": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+          "main_commits_http": 401,
+          "file_history_http": 401,
+          "complete_history": false,
+          "commits_newest_first": [
+            {
+              "sha": "8c22764a7e3675c50d4c7c9a4edb474456022b16",
+              "date": "2024-07-30T12:46:01.000Z",
+              "title": "Add tool use example to README (#64)",
+              "template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+              "template_changes": true,
+              "oid": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e"
+            },
+            {
+              "sha": "bedbcc3b91b656331bf7569fa6661dad0cec360f",
+              "date": "2024-07-18T08:56:56.000Z",
+              "title": "Add files using large-upload tool",
+              "oid": "421cda369d1e01e742b01d82e3a39c7cc82a8586",
+              "template_sha256": "b48c47f6443892716176eb200bf4ef108f64e06ca26ed0fa8ebc0a4b3992fcb2",
+              "template_changes": true
+            }
+          ],
+          "chat_template_change_after_2025_01_01": false
+        },
+        "mistral": {
+          "main_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+          "complete_history": true,
+          "main_commits_count": 34,
+          "commits_newest_first": [
+            {
+              "sha": "f67d0f47df7707eddf3fb61000e3e8713074f45c",
+              "date": "2024-08-20T16:49:38.000Z",
+              "title": "Clean up tool use snippet (#76)",
+              "template_sha256": "e16746b40344d6c5b5265988e0328a0bf7277be86f1c335156eae07e29c82826",
+              "template_changes": true
+            },
+            {
+              "sha": "b8ef225287903940a8fcc1f6e1016b29c5cc01f3",
+              "date": "2024-08-14T07:57:09.000Z",
+              "title": "Fix chat template when tool_calls is defined but None (#70)",
+              "template_sha256": "6915a233b68427506bfa4b5831b50ccc017b5fe7b30260740a069352298ff597",
+              "template_changes": true
+            },
+            {
+              "sha": "b0693ea4ce84f1a6a70ee5ac7c8efb0df82875f6",
+              "date": "2024-08-02T08:08:00.000Z",
+              "title": "Add tool calling support to chat template (#68)",
+              "template_sha256": "4b99ef822f3d62b1e3e397de7c6c95e8301160a8fd39c6cbdc8ca3ccbd999b1a",
+              "template_changes": true
+            },
+            {
+              "sha": "43ee8f4afb6fc9e4304a8ed87aaa3a36a0e06939",
+              "date": "2024-07-17T17:20:47.000Z",
+              "title": "Align tokenizer with mistral-common (#51)",
+              "template_sha256": "6b1fd7807826615a3befd86aa0a9fbfce6a98acb0f4dd66726be76b078011156",
+              "template_changes": true
+            },
+            {
+              "sha": "b85b5dd49773d14b12c9d8666044cb83df4e4086",
+              "date": "2024-06-20T15:54:14.000Z",
+              "title": "Updating chat template, trying to make it match with `mistral_common` (#44)",
+              "template_sha256": "673ba868dceeb3c871f384131142c4a9adb1bb52a5e6383a7f1fa4cc724c2904",
+              "template_changes": true
+            },
+            {
+              "sha": "bb73aaeea236d1bbe51e1f0d8acd2b96bb7793b3",
+              "date": "2024-05-22T15:54:33.000Z",
+              "title": "Upload tokenizer (#6)",
+              "template_sha256": "26a59556925c987317ce5291811ba3b7f32ec4c647c400c6cc7e3a9993007ba7",
+              "template_changes": true
+            },
+            {
+              "sha": "a3cd77bcd2b1ebb9f7423be7e5f15410e4e40507",
+              "date": "2024-05-22T15:17:17.000Z",
+              "title": "Upload tokenizer (#1)",
+              "template_sha256": null,
+              "template_changes": false
+            }
+          ],
+          "chat_template_change_after_2025_01_01": false
+        }
+      }
+    },
+    "C4": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "atp2_id": "104210",
+      "transformers_versions": [
+        "4.51.3",
+        "5.5.3"
+      ],
+      "equal_rendered_bytes_and_token_ids_across_versions": true,
+      "models": {
+        "qwen": {
+          "tokenizer_class": "Qwen2TokenizerFast",
+          "bos_token_id": null,
+          "pad_token_id_original": 151643,
+          "pad_token_id_passed_by_simulate_hf": 151643,
+          "tokenizer_eos_token_id": 151645,
+          "examples": {
+            "demo": {
+              "file": "checks/rendered_examples/qwen_demo.txt",
+              "sha256": "e7e6ba3b3e9730e137c73467fcf66c01b6677ccb8571a3bdbd01a8ddc277cc13",
+              "bytes": 1280,
+              "with_special_tokens": {
+                "count": 323,
+                "first_5_ids": [
+                  151644,
+                  8948,
+                  198,
+                  2610,
+                  525
+                ],
+                "ids_sha256": "23bacab5c47e3ce5581cf4d04982edf5e278e19bfc1a742dfca43d2bf8ec2eb5"
+              },
+              "without_special_tokens": {
+                "count": 323,
+                "first_5_ids": [
+                  151644,
+                  8948,
+                  198,
+                  2610,
+                  525
+                ],
+                "ids_sha256": "23bacab5c47e3ce5581cf4d04982edf5e278e19bfc1a742dfca43d2bf8ec2eb5"
+              },
+              "leading_bos_with_special_tokens": 0,
+              "contains_default_llama_dates": false,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 323,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 323
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 323,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 323
+                }
+              }
+            },
+            "persona_matched": {
+              "file": "checks/rendered_examples/qwen_persona_matched.txt",
+              "sha256": "aa782fd80263342afe57826fac9acf1f748d586317f86ccca08f527ea7e142f7",
+              "bytes": 2873,
+              "with_special_tokens": {
+                "count": 609,
+                "first_5_ids": [
+                  151644,
+                  8948,
+                  198,
+                  2610,
+                  525
+                ],
+                "ids_sha256": "b0435df364b668fd2a1e3c4886e576f9bf3d9f4257d269d2b77d93877eb4c489"
+              },
+              "without_special_tokens": {
+                "count": 609,
+                "first_5_ids": [
+                  151644,
+                  8948,
+                  198,
+                  2610,
+                  525
+                ],
+                "ids_sha256": "b0435df364b668fd2a1e3c4886e576f9bf3d9f4257d269d2b77d93877eb4c489"
+              },
+              "leading_bos_with_special_tokens": 0,
+              "contains_default_llama_dates": false,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 609,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 609
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 609,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 609
+                }
+              }
+            }
+          },
+          "tokenizer_class_v5_5_3": "Qwen2Tokenizer"
+        },
+        "llama": {
+          "tokenizer_class": "PreTrainedTokenizerFast",
+          "bos_token_id": 128000,
+          "pad_token_id_original": null,
+          "pad_token_id_passed_by_simulate_hf": 128009,
+          "tokenizer_eos_token_id": 128009,
+          "examples": {
+            "demo": {
+              "file": "checks/rendered_examples/llama_demo.txt",
+              "sha256": "c8fafbdec09f6a9833f80401a3658b189754249f2a0fe559323b1ad1ed2a731c",
+              "bytes": 1433,
+              "with_special_tokens": {
+                "count": 338,
+                "first_5_ids": [
+                  128000,
+                  128000,
+                  128006,
+                  9125,
+                  128007
+                ],
+                "ids_sha256": "48ee2b0fae2860ec4c1e83539f19c092e8d92fe11656ee0125a6742620cfa750"
+              },
+              "without_special_tokens": {
+                "count": 337,
+                "first_5_ids": [
+                  128000,
+                  128006,
+                  9125,
+                  128007,
+                  271
+                ],
+                "ids_sha256": "b17963182c94ee04f13a3a77392f6e0526534d8e3021e5e5614a14ecb2a7f86a"
+              },
+              "leading_bos_with_special_tokens": 2,
+              "contains_default_llama_dates": true,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 338,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 337
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 338,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 337
+                }
+              }
+            },
+            "persona_matched": {
+              "file": "checks/rendered_examples/llama_persona_matched.txt",
+              "sha256": "5ec4d63a283714e0c9042e15ec14b02e587546253b42c1a713ab11e6b08544bf",
+              "bytes": 3026,
+              "with_special_tokens": {
+                "count": 618,
+                "first_5_ids": [
+                  128000,
+                  128000,
+                  128006,
+                  9125,
+                  128007
+                ],
+                "ids_sha256": "3c5635e65adea6639632cedca206a79f7e707ea67989a78f27566a350702320f"
+              },
+              "without_special_tokens": {
+                "count": 617,
+                "first_5_ids": [
+                  128000,
+                  128006,
+                  9125,
+                  128007,
+                  271
+                ],
+                "ids_sha256": "aa712a149cf9941e747bbd56e8435ef502f6247d0754d5efe3c63d07cbdccb96"
+              },
+              "leading_bos_with_special_tokens": 2,
+              "contains_default_llama_dates": true,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 618,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 617
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 618,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 617
+                }
+              }
+            }
+          },
+          "tokenizer_class_v5_5_3": "TokenizersBackend"
+        },
+        "mistral": {
+          "tokenizer_class": "LlamaTokenizerFast",
+          "bos_token_id": 1,
+          "pad_token_id_original": null,
+          "pad_token_id_passed_by_simulate_hf": 2,
+          "tokenizer_eos_token_id": 2,
+          "examples": {
+            "demo": {
+              "file": "checks/rendered_examples/mistral_demo.txt",
+              "sha256": "b302718071ef064404a5925d5c961a05a75c6655655340aff23b6a8bbae3c987",
+              "bytes": 1219,
+              "with_special_tokens": {
+                "count": 349,
+                "first_5_ids": [
+                  1,
+                  1,
+                  3,
+                  1763,
+                  1228
+                ],
+                "ids_sha256": "45bbdb32f55fd2cebda15693faeac031d0517d57bc5d4ab5ad20bb545ca7f554"
+              },
+              "without_special_tokens": {
+                "count": 348,
+                "first_5_ids": [
+                  1,
+                  3,
+                  1763,
+                  1228,
+                  1032
+                ],
+                "ids_sha256": "fd1f3f1c7239b6f2ed5e1678385e3c286c989b54aacfd9be3edb89f91e3e94e6"
+              },
+              "leading_bos_with_special_tokens": 2,
+              "contains_default_llama_dates": false,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 349,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 348
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 349,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 348
+                }
+              }
+            },
+            "persona_matched": {
+              "file": "checks/rendered_examples/mistral_persona_matched.txt",
+              "sha256": "40155116225cb217f66e482581e1c64733c5400029af05b4fe84edfee216015a",
+              "bytes": 2812,
+              "with_special_tokens": {
+                "count": 662,
+                "first_5_ids": [
+                  1,
+                  1,
+                  3,
+                  1763,
+                  1228
+                ],
+                "ids_sha256": "d6b09da2d569cd32993e640f2426ed351bba500d49f56f8046986f4b44079c14"
+              },
+              "without_special_tokens": {
+                "count": 661,
+                "first_5_ids": [
+                  1,
+                  3,
+                  1763,
+                  1228,
+                  1032
+                ],
+                "ids_sha256": "accf0cff4427e04db4732c00c713cfa04df02de80318c9152d3bbdfd74735390"
+              },
+              "leading_bos_with_special_tokens": 2,
+              "contains_default_llama_dates": false,
+              "preprocess_source_execution_same_tokenizer": {
+                "4.51.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 662,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 661
+                },
+                "5.5.3": {
+                  "plain_string_uses_with_special_tokens": true,
+                  "plain_string_count": 662,
+                  "chat_uses_without_special_tokens": true,
+                  "chat_count": 661
+                }
+              }
+            }
+          },
+          "tokenizer_class_v5_5_3": "TokenizersBackend"
+        }
+      }
+    },
+    "D1": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "mmmu_commit": "aa9b70da92c2825b3d544d1a11b36856bd92f6c3",
+      "signatures": {
+        "get_multi_choice_info": "(options)",
+        "parse_multi_choice_response": "(response, all_choices, index2ans)"
+      },
+      "lines": {
+        "mmmu/utils/eval_utils.py": [
+          10,
+          62
+        ],
+        "mmmu/utils/data_utils.py": [
+          58,
+          71
+        ]
+      },
+      "absent_from_upstream_synrec_utils": true
+    },
+    "D2": {
+      "status": "PASS",
+      "fidelity_implication": "no change",
+      "raw_choices": "['Excellent', 'Good', 'Only fair', 'Poor', 'Not sure', 'Refused/Web blank']",
+      "parser_signatures": {
+        "get_multi_choice_info": "(options)",
+        "parse_multi_choice_response": "(response, all_choices, index2ans)"
+      },
+      "runs": {
+        "raw_string": {
+          "number_of_choices": 75,
+          "first_ten_keys": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "mapping": {
+            "A": "[",
+            "B": "'",
+            "C": "E",
+            "D": "x",
+            "E": "c",
+            "F": "e",
+            "G": "l",
+            "H": "l",
+            "I": "e",
+            "J": "n",
+            "K": "t",
+            "L": "'",
+            "M": ",",
+            "N": " ",
+            "O": "'",
+            "P": "G",
+            "Q": "o",
+            "R": "o",
+            "S": "d",
+            "T": "'",
+            "U": ",",
+            "V": " ",
+            "W": "'",
+            "X": "O",
+            "Y": "n",
+            "Z": "l",
+            "[": "y",
+            "\\": " ",
+            "]": "f",
+            "^": "a",
+            "_": "i",
+            "`": "r",
+            "a": "'",
+            "b": ",",
+            "c": " ",
+            "d": "'",
+            "e": "P",
+            "f": "o",
+            "g": "o",
+            "h": "r",
+            "i": "'",
+            "j": ",",
+            "k": " ",
+            "l": "'",
+            "m": "N",
+            "n": "o",
+            "o": "t",
+            "p": " ",
+            "q": "s",
+            "r": "u",
+            "s": "r",
+            "t": "e",
+            "u": "'",
+            "v": ",",
+            "w": " ",
+            "x": "'",
+            "y": "R",
+            "z": "e",
+            "{": "f",
+            "|": "u",
+            "}": "s",
+            "~": "e",
+            "": "d",
+            "": "/",
+            "": "W",
+            "": "e",
+            "": "b",
+            "": " ",
+            "": "b",
+            "": "l",
+            "": "a",
+            "": "n",
+            "": "k",
+            "": "'",
+            "": "]"
+          },
+          "example_responses": [
+            {
+              "response": "D",
+              "answer": "D",
+              "used_random_fallback": false
+            },
+            {
+              "response": "Poor",
+              "answer": "O",
+              "used_random_fallback": true
+            },
+            {
+              "response": "D. Poor",
+              "answer": "D",
+              "used_random_fallback": true
+            },
+            {
+              "response": "After thinking about this question for quite a while, I would say the justices are doing a poor job at keeping politics out of their decisions.",
+              "answer": "a",
+              "used_random_fallback": false
+            }
+          ]
+        },
+        "evaluated_list": {
+          "number_of_choices": 6,
+          "first_ten_keys": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "mapping": {
+            "A": "Excellent",
+            "B": "Good",
+            "C": "Only fair",
+            "D": "Poor",
+            "E": "Not sure",
+            "F": "Refused/Web blank"
+          },
+          "example_responses": [
+            {
+              "response": "D",
+              "answer": "D",
+              "used_random_fallback": false
+            },
+            {
+              "response": "Poor",
+              "answer": "F",
+              "used_random_fallback": true
+            },
+            {
+              "response": "D. Poor",
+              "answer": "A",
+              "used_random_fallback": true
+            },
+            {
+              "response": "After thinking about this question for quite a while, I would say the justices are doing a poor job at keeping politics out of their decisions.",
+              "answer": "D",
+              "used_random_fallback": false
+            }
+          ]
+        }
+      },
+      "random_seed_per_run": 42
+    },
+    "D3": {
+      "status": "PASS",
+      "fidelity_implication": "proposed change: record the released simulator path mismatch in §6",
+      "release_input_path": "data/atp/human_test.csv",
+      "actual_input_path": "data/human_test.csv",
+      "simulate_py_lines": {
+        "atp1": 46,
+        "atp2": 49
+      }
+    }
+  }
+}
